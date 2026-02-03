@@ -1,0 +1,143 @@
+.page {
+    padding: calc(var(--header-height) + 4rem) 0 6rem;
+    background-color: var(--bg-body);
+    min-height: 100vh;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 5rem;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+}
+
+.lead {
+    font-size: 1.25rem;
+    color: var(--text-secondary);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.visionSection {
+    margin-bottom: 5rem;
+}
+
+.visionCard {
+    background: var(--bg-surface-glass);
+    backdrop-filter: var(--glass-blur);
+    border: var(--glass-border);
+    padding: 4rem;
+    border-radius: 2rem;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    box-shadow: var(--shadow-xl);
+}
+
+.visionCard h2 {
+    font-size: 2.5rem;
+    margin: 1.5rem 0;
+}
+
+.visionCard p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--text-secondary);
+}
+
+.alignmentGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 6rem;
+}
+
+.alignItem {
+    display: flex;
+    gap: 1.5rem;
+    padding: 2rem;
+    background: var(--bg-surface);
+    border-radius: 1.25rem;
+    border: 1px solid var(--border-color);
+    transition: transform 0.3s ease;
+}
+
+.alignItem:hover {
+    transform: translateY(-5px);
+}
+
+.alignItem h4 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.alignItem p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.statsRow {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+    margin-bottom: 6rem;
+}
+
+.statBox {
+    text-align: center;
+    flex: 1;
+    min-width: 200px;
+}
+
+.statBox h3 {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--color-primary);
+    margin-bottom: 0.5rem;
+}
+
+.statBox p {
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.pitch {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    padding: 4rem;
+    border-radius: 2.5rem;
+    color: white;
+    text-align: center;
+}
+
+.pitch h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.pitch p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: 0 auto;
+    opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .visionCard {
+        padding: 2rem;
+    }
+
+    .pitch {
+        padding: 2rem;
+    }
+}

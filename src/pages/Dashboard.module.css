@@ -1,0 +1,111 @@
+.dashboard {
+    padding: calc(var(--header-height) + 2rem) 0 4rem;
+    background-color: var(--bg-body);
+    min-height: 100vh;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.welcome h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+.welcome p {
+    color: var(--text-secondary);
+}
+
+.statGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.statCard {
+    background: var(--bg-surface);
+    padding: 1.5rem;
+    border-radius: 1rem;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-sm);
+}
+
+.statValue {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+    color: var(--color-primary);
+}
+
+.statLabel {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+}
+
+.sectionTitle {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.list {
+    background: var(--bg-surface);
+    border-radius: 1rem;
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+}
+
+.listItem {
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background var(--transition-fast);
+}
+
+.listItem:last-child {
+    border-bottom: none;
+}
+
+.listItem:hover {
+    background: var(--bg-body);
+}
+
+.itemInfo h4 {
+    font-size: 1rem;
+    margin-bottom: 0.25rem;
+}
+
+.itemStatus {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 2rem;
+    font-weight: 600;
+}
+
+.miniInput {
+    width: 100%;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.4rem;
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+}
+
+.miniInput:focus {
+    border-color: var(--color-primary);
+    outline: none;
+}
+
+textarea.miniInput {
+    min-height: 80px;
+    resize: vertical;
+}

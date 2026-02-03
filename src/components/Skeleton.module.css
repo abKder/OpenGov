@@ -1,0 +1,37 @@
+.skeleton {
+    background: var(--border-color);
+    background: linear-gradient(90deg,
+            var(--bg-surface) 25%,
+            var(--bg-body) 50%,
+            var(--bg-surface) 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+    border-radius: 4px;
+}
+
+.text {
+    margin-bottom: 0.5rem;
+}
+
+.title {
+    margin-bottom: 1rem;
+}
+
+.avatar {
+    border-radius: 50%;
+}
+
+.card {
+    height: 200px;
+    border-radius: 1rem;
+}
+
+@keyframes loading {
+    0% {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+}

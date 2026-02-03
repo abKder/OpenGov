@@ -1,0 +1,211 @@
+.page {
+    padding: calc(var(--header-height) + 4rem) 0 8rem;
+    background-color: var(--bg-body);
+    min-height: 100vh;
+}
+
+.header {
+    margin-bottom: 5rem;
+    text-align: center;
+}
+
+.heroText h1 {
+    font-size: 4rem;
+    font-weight: 900;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.04em;
+}
+
+.heroText p {
+    font-size: 1.25rem;
+    color: var(--text-secondary);
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+.filterBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--bg-surface-glass);
+    backdrop-filter: var(--glass-blur);
+    padding: 1.5rem 2rem;
+    border-radius: 1.5rem;
+    border: var(--glass-border);
+    box-shadow: var(--shadow-md);
+    margin-bottom: 4rem;
+    gap: 2rem;
+    animation: fadeIn 0.8s ease-out;
+}
+
+.searchGroup {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: var(--bg-surface);
+    padding: 0.75rem 1.25rem;
+    border-radius: 1rem;
+    border: 1px solid var(--border-color);
+    flex: 1;
+    max-width: 600px;
+}
+
+.searchGroup input {
+    border: none;
+    background: none;
+    width: 100%;
+    font-size: 1rem;
+    color: var(--text-primary);
+    outline: none;
+}
+
+.reportList {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
+    gap: 2.5rem;
+}
+
+.reportCard {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 2rem;
+    padding: 2.5rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.reportCard:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    border-color: var(--color-primary);
+}
+
+.cardHeader {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.deptIcon {
+    background: rgba(16, 185, 129, 0.1);
+    padding: 1rem;
+    border-radius: 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.deptName {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.reportTitle {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-top: 0.25rem;
+}
+
+.cardInfo {
+    display: flex;
+    gap: 2rem;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.infoItem {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.impactBox {
+    background: var(--bg-body);
+    padding: 1.25rem;
+    border-radius: 1rem;
+    font-size: 0.95rem;
+    border: 1px dashed var(--border-color);
+}
+
+.impactBox strong {
+    color: var(--text-primary);
+}
+
+.cardFooter {
+    margin-top: auto;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.statusTag {
+    background: rgba(16, 185, 129, 0.1);
+    color: var(--color-success);
+    padding: 0.4rem 1rem;
+    border-radius: 2rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.viewBtn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--color-primary);
+    font-weight: 600;
+    background: none;
+    border: none;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: gap 0.2s;
+}
+
+.viewBtn:hover {
+    gap: 0.75rem;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 1024px) {
+    .reportList {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .heroText h1 {
+        font-size: 2.5rem;
+    }
+
+    .filterBar {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .reportCard {
+        padding: 1.5rem;
+    }
+
+    .cardInfo {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+}
